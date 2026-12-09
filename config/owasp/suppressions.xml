@@ -10,60 +10,7 @@
     <cve>CVE-2024-35255</cve>
   </suppress>
   <suppress>
-    <notes>Tomcat suppression</notes>
-    <cve>CVE-2026-65637</cve>
-    <cve>CVE-2026-65905</cve>
-    <cve>CVE-2026-65182</cve>
-    <cve>CVE-2026-68525</cve>
-    <cve>CVE-2026-65183</cve>
-    <cve>CVE-2026-66422</cve>
-    <cve>CVE-2026-68569</cve>
-    <cve>CVE-2026-65927</cve>
-    <cve>CVE-2026-68763</cve>
-    <cve>CVE-2026-73180</cve>
-    <cve>CVE-2026-66299</cve>
-    <cve>CVE-2026-65637</cve>
-    <cve>CVE-2026-65182</cve>
-    <cve>CVE-2026-65183</cve>
-    <cve>CVE-2026-65905</cve>
-    <cve>CVE-2026-65927</cve>
-    <cve>CVE-2026-68763</cve>
-    <cve>CVE-2026-73180</cve>
-    <cve>CVE-2026-68525</cve>
-    <cve>CVE-2026-68569</cve>
-    <cve>CVE-2026-66422</cve>
-    <cve>CVE-2026-59903</cve>
-    <cve>CVE-2026-56818</cve>
-    <cve>CVE-2026-73507</cve>
-    <cve>CVE-2026-73508</cve>
-    <cve>CVE-2026-41707</cve>
-    <cve>CVE-2026-59902</cve>
-    <cve>CVE-2026-69854</cve>
-  </suppress>
-  <suppress>
-    <notes>proton-j suppression</notes>
-    <cve>CVE-2026-66257</cve>
-    <cve>CVE-2026-66273</cve>
-    <cve>CVE-2026-66274</cve>
-    <cve>CVE-2026-66275</cve>
-    <cve>CVE-2026-66276</cve>
-    <cve>CVE-2026-66277</cve>
-  </suppress>
-  <suppress>
     <notes>azure sdk suppression</notes>
     <cve>CVE-2026-33117</cve>
-  </suppress>
-  <suppress>
-    <notes>netty suppression</notes>
-    <cve>CVE-2026-89044</cve>
-  </suppress>
-  <suppress>
-    <notes>kotlin suppression</notes>
-    <cve>CVE-2026-53914</cve>
-  </suppress>
-  <suppress>
-    <notes>azure-security-keyvault-secrets</notes>
-    <cve>CVE-2026-85922</cve>
-    <cve>CVE-2026-85925</cve>
   </suppress>
 </suppressions>
